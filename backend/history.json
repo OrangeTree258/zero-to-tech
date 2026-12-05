@@ -1,0 +1,37 @@
+[
+  {
+    "text": "这部电影很不错",
+    "score": 0.99,
+    "label": "偏积极",
+    "pinyin": "zhè bù diàn yǐng hěn bú cuò",
+    "created_at": "2026-12-04T12:21:03+00:00"
+  },
+  {
+    "text": "\"牛来\"",
+    "score": 0.5,
+    "label": "中性",
+    "pinyin": "\" niú lái \"",
+    "created_at": "2026-12-04T12:21:28+00:00"
+  },
+  {
+    "text": "今天的风很轻，适合把脑海里的想法慢慢写下来。",
+    "score": 1.0,
+    "label": "偏积极",
+    "pinyin": "jīn tiān de fēng hěn qīng ， shì hé bǎ nǎo hǎi lǐ de xiǎng fǎ màn màn xiě xià lái 。",
+    "created_at": "2026-12-04T12:47:01+00:00"
+  },
+  {
+    "text": "昨日一去不复回",
+    "score": 0.6,
+    "label": "偏积极",
+    "pinyin": "zuó rì yī qù bù fù huí",
+    "created_at": "2026-12-05T03:03:01+00:00"
+  },
+  {
+    "text": "开心比什么都贵",
+    "score": 0.94,
+    "label": "偏积极",
+    "pinyin": "kāi xīn bǐ shén me dōu guì",
+    "created_at": "2026-12-05T03:03:10+00:00"
+  }
+]
